@@ -58,14 +58,16 @@ export function Button({
             <Text style={u.buttonText}>{title}</Text>
           </View>
         ) : (
-          <LinearGradient
-            colors={['#238fff', '#7652fa', '#b343e7']}
-            start={{ x: 0, y: 0 }}
-            end={{ x: 1, y: 1 }}
-            style={u.button}
-          >
+          <View style={u.button}>
+            <LinearGradient
+              colors={['#238fff', '#7652fa', '#b343e7']}
+              start={{ x: 0, y: 0 }}
+              end={{ x: 1, y: 1 }}
+              pointerEvents="none"
+              style={StyleSheet.absoluteFill}
+            />
             <Text style={u.buttonText}>{title}</Text>
-          </LinearGradient>
+          </View>
         )}
       </Animated.View>
     </Pressable>
@@ -304,10 +306,12 @@ export function Hero({
         { height: layout.compact ? 240 : layout.expanded ? 320 : 270 },
       ]}
     >
-      <LinearGradient
-        colors={['transparent', '#080b1d22', '#080b1def']}
-        style={u.heroShade}
-      >
+      <View style={u.heroShade}>
+        <LinearGradient
+          colors={['transparent', '#080b1d22', '#080b1def']}
+          pointerEvents="none"
+          style={StyleSheet.absoluteFill}
+        />
         <Text style={s.label}>{eyebrow}</Text>
         <Text style={[s.title, { fontSize: 25 }]}>{title}</Text>
         <Text style={s.text}>{subtitle}</Text>
@@ -320,7 +324,7 @@ export function Hero({
             {action}　<Text style={{ color: colors.blue }}>→</Text>
           </Text>
         </Pressable>
-      </LinearGradient>
+      </View>
     </ImageBackground>
   );
 }
@@ -396,6 +400,7 @@ export function InfoRow({ label, value }: { label: string; value: string }) {
 }
 const u = StyleSheet.create({
   button: {
+    overflow: 'hidden',
     borderRadius: 16,
     minHeight: 50,
     padding: 14,

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Pressable } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 import { NavigationContainer, DarkTheme } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import {
@@ -85,18 +85,23 @@ function FloatingTabs({ state, descriptors, navigation }: BottomTabBarProps) {
             }}
           >
             {active ? (
-              <LinearGradient
-                colors={['#247dca', '#6749c4']}
+              <View
                 style={{
                   width: 46,
                   height: 46,
                   borderRadius: 20,
+                  overflow: 'hidden',
                   alignItems: 'center',
                   justifyContent: 'center',
                 }}
               >
+                <LinearGradient
+                  colors={['#247dca', '#6749c4']}
+                  style={StyleSheet.absoluteFill}
+                  pointerEvents="none"
+                />
                 <Icon size={24} color="#d8f2ff" strokeWidth={1.8} />
-              </LinearGradient>
+              </View>
             ) : (
               <Icon size={23} color="#7986a9" strokeWidth={1.6} />
             )}

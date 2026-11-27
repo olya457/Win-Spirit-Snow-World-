@@ -160,7 +160,7 @@ export function Onboarding() {
                 colors={['transparent', 'transparent', colors.bg]}
                 style={StyleSheet.absoluteFill}
               />
-              <SafeAreaView edges={['top', 'left']} style={w.top}>
+              <SafeAreaView edges={['top', 'left', 'right']} style={w.top}>
                 <Text style={w.brand}>✦ NORTH POLE</Text>
                 <Button
                   title="Skip"
@@ -235,7 +235,7 @@ const w = StyleSheet.create({
   splashContent: { flex: 1, alignItems: 'center', paddingHorizontal: 16 },
   top: {
     flexDirection: 'row',
-    justifyContent: 'space-between',
+    justifyContent: 'flex-start',
     alignItems: 'center',
     padding: 20,
     gap: 10,

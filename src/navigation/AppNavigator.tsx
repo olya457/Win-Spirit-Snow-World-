@@ -133,6 +133,9 @@ function FloatingTabs({ state, descriptors, navigation }: BottomTabBarProps) {
     </MotionView>
   );
 }
+function renderFloatingTabs(props: BottomTabBarProps) {
+  return <FloatingTabs {...props} />;
+}
 function MainTabs() {
   const layout = useResponsiveLayout(true);
   const { sidebar, contentInset } = getNavigationLayout(
@@ -142,7 +145,7 @@ function MainTabs() {
   return (
     <NavigationInsetContext.Provider value={contentInset}>
       <Tabs.Navigator
-        tabBar={FloatingTabs}
+        tabBar={renderFloatingTabs}
         screenOptions={{
           headerShown: false,
           tabBarPosition: sidebar ? 'left' : 'bottom',

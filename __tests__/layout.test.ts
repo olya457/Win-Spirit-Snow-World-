@@ -1,4 +1,4 @@
-import { getResponsiveLayout } from '../src/utils/layout';
+import { getResponsiveLayout, getNavigationLayout } from '../src/utils/layout';
 
 test('320-point screens keep cards readable without horizontal overflow', () => {
   const layout = getResponsiveLayout(320, 568);
@@ -27,4 +27,19 @@ test('landscape, safe areas and larger text remain within the available window',
   const tablet = getResponsiveLayout(1366, 1024);
   expect(tablet.frameWidth).toBe(1120);
   expect(tablet.gridColumns).toBe(4);
+});
+
+test('navigation changes position on rotation and reserves space for the rail', () => {
+  expect(getNavigationLayout(466, 678)).toEqual({
+    sidebar: false,
+    contentInset: 0,
+  });
+  expect(getNavigationLayout(678, 466)).toEqual({
+    sidebar: true,
+    contentInset: 96,
+  });
+  expect(getNavigationLayout(669, 951).sidebar).toBe(false);
+  const { contentInset } = getNavigationLayout(951, 669);
+  const layout = getResponsiveLayout(951 - contentInset, 669, 1, 70);
+  expect(layout.frameWidth + contentInset + 70).toBe(951);
 });

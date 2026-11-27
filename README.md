@@ -19,7 +19,7 @@ Run `npm run ios` or `npm run android` in another terminal. Android requires JDK
 ## Features
 
 - Four-second WebView snow animation, followed by first-run onboarding.
-- Five floating navigation tabs with icon-only buttons.
+- Five icon-only navigation tabs: a floating bottom bar in portrait and a scrollable left rail in landscape, with reserved content space.
 - Searchable catalogs with the supplied descriptions, safety instructions, categories and local images.
 - Date, time and guest selection; saved QR tickets; used and cancelled ticket history.
 - Food customization, quantity controls, cart totals and saved QR orders.

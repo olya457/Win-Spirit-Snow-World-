@@ -34,3 +34,8 @@ export function getResponsiveLayout(
     landscape: width > height,
   };
 }
+
+export function getNavigationLayout(width: number, height: number) {
+  const sidebar = width > height;
+  return { sidebar, contentInset: sidebar ? 96 : 0 };
+}

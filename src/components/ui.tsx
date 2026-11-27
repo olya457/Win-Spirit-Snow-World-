@@ -187,7 +187,7 @@ export function Screen({
                   maxWidth: frameWidth,
                   alignSelf: 'center',
                 },
-                tabs && { paddingBottom: 120 },
+                tabs && { paddingBottom: layout.sideNavigation ? 36 : 120 },
               ]}
             >
               {children}

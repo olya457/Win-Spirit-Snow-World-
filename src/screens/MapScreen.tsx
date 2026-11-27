@@ -163,7 +163,9 @@ export function MapScreen() {
       <View style={{ flex: 1 }}>
         <ScrollView
           ref={vertical}
-          contentContainerStyle={{ paddingBottom: standalone ? 20 : 110 }}
+          contentContainerStyle={{
+            paddingBottom: standalone || layout.sideNavigation ? 20 : 110,
+          }}
         >
           <ScrollView ref={horizontal} horizontal>
             <ImageBackground
@@ -264,7 +266,7 @@ export function MapScreen() {
               s.card,
               {
                 position: 'absolute',
-                bottom: standalone ? 20 : 112,
+                bottom: standalone || layout.sideNavigation ? 20 : 112,
                 left: 12,
                 right: layout.expanded ? undefined : 12,
                 width: layout.expanded ? 320 : undefined,

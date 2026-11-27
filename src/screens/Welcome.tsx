@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import {
-  Image,
   ImageBackground,
   ScrollView,
   StyleSheet,
@@ -9,6 +8,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import LinearGradient from 'react-native-linear-gradient';
+import { Snowflake } from 'lucide-react-native';
 import { WebView } from 'react-native-webview';
 import { artwork } from '../data/catalog';
 import { Button } from '../components/ui';
@@ -16,7 +16,7 @@ import { colors, styles as s } from '../theme';
 import { useResponsiveLayout } from '../hooks/useResponsiveLayout';
 import { MotionView, WinterAtmosphere } from '../components/Motion';
 import { useApp } from '../store/AppStore';
-const snowHtml = `<!doctype html><html><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;background:transparent;overflow:hidden;height:100%}.snow{position:absolute;top:-20px;color:#d9efff;animation:fall 4s linear infinite;font-size:14px}@keyframes fall{to{transform:translate(35px,100vh);opacity:0}}.bar{position:absolute;bottom:5%;left:30%;width:40%;height:4px;background:#292c45;border-radius:4px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,#258fff,#ba43ee);animation:load 4s linear forwards}@keyframes load{from{width:0}to{width:100%}}@media(prefers-reduced-motion:reduce){.snow{display:none}.fill{animation:none;width:100%}}</style><body><div class="bar"><div class="fill"></div></div><script>for(let i=0;i<32;i++){const el=document.createElement('span');el.className='snow';el.textContent='✦';el.style.left=(i*37%100)+'%';el.style.animationDelay=(-(i%8)/2)+'s';el.style.opacity='.5';document.body.appendChild(el)}setTimeout(()=>window.ReactNativeWebView.postMessage('finished'),4000)</script></body></html>`;
+const snowHtml = `<!doctype html><html><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;background:transparent;overflow:hidden;height:100%}.snow{position:absolute;top:-20px;color:#d9efff;animation:fall 4s linear infinite;font-size:14px}@keyframes fall{to{transform:translate(35px,100vh);opacity:0}}.bar{position:absolute;bottom:5%;left:30%;width:40%;height:4px;background:#16466c;border-radius:4px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,#258fff,#58c9ee);animation:load 4s linear forwards}@keyframes load{from{width:0}to{width:100%}}@media(prefers-reduced-motion:reduce){.snow{display:none}.fill{animation:none;width:100%}}</style><body><div class="bar"><div class="fill"></div></div><script>for(let i=0;i<32;i++){const el=document.createElement('span');el.className='snow';el.textContent='✦';el.style.left=(i*37%100)+'%';el.style.animationDelay=(-(i%8)/2)+'s';el.style.opacity='.5';document.body.appendChild(el)}setTimeout(()=>window.ReactNativeWebView.postMessage('finished'),4000)</script></body></html>`;
 export function Splash({ onComplete }: { onComplete: () => void }) {
   const [failed, setFailed] = useState(false);
   const layout = useResponsiveLayout();
@@ -34,9 +34,9 @@ export function Splash({ onComplete }: { onComplete: () => void }) {
   }, [failed, onComplete]);
   return (
     <View style={s.screen}>
-      <ImageBackground source={artwork.entrance} style={{ flex: 1 }}>
+      <ImageBackground source={artwork.splash} style={{ flex: 1 }}>
         <LinearGradient
-          colors={['#080b1d44', '#080b1d44', colors.bg]}
+          colors={['#082c5866', '#10528a88', colors.bg]}
           style={StyleSheet.absoluteFill}
         />
         <View
@@ -51,9 +51,10 @@ export function Splash({ onComplete }: { onComplete: () => void }) {
           ]}
         >
           <MotionView>
-            <Image
-              source={artwork.logo}
-              style={{ width: logoSize, height: logoSize, borderRadius: 35 }}
+            <Snowflake
+              size={logoSize}
+              color={colors.blue}
+              strokeWidth={1}
             />
           </MotionView>
           <MotionView
@@ -66,10 +67,7 @@ export function Splash({ onComplete }: { onComplete: () => void }) {
                 { textAlign: 'center', fontSize: layout.compact ? 28 : 32 },
               ]}
             >
-              Win Spirit
-            </Text>
-            <Text style={[s.text, { textAlign: 'center', fontSize: 18 }]}>
-              Snow World
+              SnowSpirit Adventure
             </Text>
           </MotionView>
         </View>
@@ -95,7 +93,7 @@ export function Splash({ onComplete }: { onComplete: () => void }) {
 const slides = [
   {
     image: artwork.entrance,
-    eyebrow: 'Welcome to North Pole',
+    eyebrow: 'Welcome to SnowSpirit Adventure',
     title: 'Your winter story starts here',
     text: 'Discover spectacular snow rides, magical attractions, and unforgettable outdoor experiences.',
   },
@@ -161,7 +159,6 @@ export function Onboarding() {
                 style={StyleSheet.absoluteFill}
               />
               <SafeAreaView edges={['top', 'left', 'right']} style={w.top}>
-                <Text style={w.brand}>✦ NORTH POLE</Text>
                 <Button
                   title="Skip"
                   secondary
@@ -212,7 +209,7 @@ export function Onboarding() {
                         height: 6,
                         width: i === index ? 25 : 6,
                         borderRadius: 8,
-                        backgroundColor: i === index ? '#8763ff' : '#363e5c',
+                        backgroundColor: i === index ? colors.blue : colors.border,
                       }}
                     />
                   ))}
@@ -222,7 +219,7 @@ export function Onboarding() {
                   disabled={busy}
                   onPress={() => (index < 2 ? setIndex(index + 1) : finish())}
                 />
-                <Text style={w.credit}>Organized by Win Spirit Snow World</Text>
+                <Text style={w.credit}>Organized by SnowSpirit Adventure</Text>
               </View>
             </SafeAreaView>
           </MotionView>
@@ -235,17 +232,11 @@ const w = StyleSheet.create({
   splashContent: { flex: 1, alignItems: 'center', paddingHorizontal: 16 },
   top: {
     flexDirection: 'row',
-    justifyContent: 'flex-start',
+    justifyContent: 'flex-end',
     alignItems: 'center',
     padding: 20,
     gap: 10,
   },
-  brand: {
-    fontSize: 10,
-    fontWeight: '800',
-    color: colors.text,
-    letterSpacing: 2,
-  },
   intro: { flex: 1, justifyContent: 'center' },
-  credit: { fontSize: 10, color: '#69748f', textAlign: 'center' },
+  credit: { fontSize: 10, color: colors.muted, textAlign: 'center' },
 });

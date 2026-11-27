@@ -23,6 +23,7 @@ export type Item = {
   location?: string;
 };
 export const artwork = {
+  splash: require('../assets/snowspirit-adventure-splash.png'),
   logo: require('../assets/snow-world-logo.png'),
   entrance: require('../assets/snow-world-entrance.png'),
   indoor: require('../assets/snow-world-atrium.png'),

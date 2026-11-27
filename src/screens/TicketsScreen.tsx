@@ -112,7 +112,7 @@ export function TicketScreen({ route, navigation }: Props<'Ticket'>) {
         }}
       >
         <Text style={{ color: '#1a284c', fontWeight: '800', letterSpacing: 2 }}>
-          ✦ NORTH POLE
+          ✦ SnowSpirit Adventure
         </Text>
         <Text style={{ color: '#256e84', fontWeight: '700' }}>
           {ticket.status}

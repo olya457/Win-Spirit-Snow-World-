@@ -19,6 +19,7 @@ import {
 } from 'react-native';
 import { NavigationContext } from '@react-navigation/native';
 import LinearGradient from 'react-native-linear-gradient';
+import { winterGradient } from '../theme';
 
 const MotionContext = createContext({ reduced: true, active: true });
 export function MotionProvider({ children }: { children: React.ReactNode }) {
@@ -216,7 +217,9 @@ export function WinterAtmosphere() {
       style={StyleSheet.absoluteFill}
     >
       <LinearGradient
-        colors={['#15204455', '#10142c22', 'transparent']}
+        colors={winterGradient}
+        start={{ x: 0, y: 0 }}
+        end={{ x: 1, y: 1 }}
         style={StyleSheet.absoluteFill}
       />
       {Array.from({ length: 5 }, (_, i) => (
@@ -300,7 +303,7 @@ export function ProgressGlow({ value }: { value: number }) {
         }}
       >
         <LinearGradient
-          colors={['#258fff', '#ad48ef']}
+          colors={['#1676cf', '#58c9ee']}
           start={{ x: 0, y: 0 }}
           end={{ x: 1, y: 0 }}
           style={m.progress}

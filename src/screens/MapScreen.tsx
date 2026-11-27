@@ -198,7 +198,7 @@ export function MapScreen() {
                       borderWidth: 2,
                       borderColor: colors.blue,
                       backgroundColor:
-                        selected?.id === place.id ? '#ec40c8' : '#143a72',
+                        selected?.id === place.id ? '#258bad' : '#143a72',
                       alignItems: 'center',
                       justifyContent: 'center',
                     }}

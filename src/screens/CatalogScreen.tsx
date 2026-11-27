@@ -125,7 +125,7 @@ export function CatalogScreen({ kind }: { kind: Kind }) {
                   top: -4,
                   right: -3,
                   color: colors.text,
-                  backgroundColor: '#8059ed',
+                  backgroundColor: '#208ab5',
                   borderRadius: 9,
                   paddingHorizontal: 4,
                   fontSize: 10,
@@ -146,7 +146,7 @@ export function CatalogScreen({ kind }: { kind: Kind }) {
         title={texts[2]}
         subtitle={texts[3]}
         eyebrow={
-          kind === 'food' ? 'Chef’s winter special' : 'North Pole · Snow World'
+          kind === 'food' ? 'Chef’s winter special' : 'SnowSpirit Adventure'
         }
         action={texts[4]}
         onPress={

@@ -1,13 +1,14 @@
 import { StyleSheet } from 'react-native';
 export const colors = {
-  bg: '#080b1d',
-  panel: '#14172b',
-  border: '#2a304b',
-  text: '#f4f5ff',
-  muted: '#939dbb',
-  blue: '#83bdff',
-  pink: '#c143eb',
+  bg: '#082c58',
+  panel: '#103e65',
+  border: '#39779b',
+  text: '#f1faff',
+  muted: '#bed9ec',
+  blue: '#a5e5ff',
+  pink: '#66cfff',
 };
+export const winterGradient = ['#082c58', '#10528a', '#237da3'];
 export const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.bg },
   content: { padding: 18, gap: 16, paddingBottom: 36 },

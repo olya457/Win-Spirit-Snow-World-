@@ -60,7 +60,7 @@ export function Button({
         ) : (
           <View style={u.button}>
             <LinearGradient
-              colors={['#238fff', '#7652fa', '#b343e7']}
+              colors={['#125ca8', '#167dab', '#258bad']}
               start={{ x: 0, y: 0 }}
               end={{ x: 1, y: 1 }}
               pointerEvents="none"
@@ -308,7 +308,7 @@ export function Hero({
     >
       <View style={u.heroShade}>
         <LinearGradient
-          colors={['transparent', '#080b1d22', '#080b1def']}
+          colors={['transparent', '#082c5822', '#082c58ef']}
           pointerEvents="none"
           style={StyleSheet.absoluteFill}
         />

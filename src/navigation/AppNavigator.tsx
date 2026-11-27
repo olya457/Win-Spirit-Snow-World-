@@ -53,8 +53,8 @@ function FloatingTabs({ state, descriptors, navigation }: BottomTabBarProps) {
         flexDirection: sidebar ? 'column' : 'row',
         borderRadius: 28,
         borderWidth: 1,
-        borderColor: '#353c60',
-        backgroundColor: '#10172cf5',
+        borderColor: '#39779b',
+        backgroundColor: '#103e65f5',
         shadowColor: '#000',
         shadowOpacity: 0.4,
         shadowRadius: 15,
@@ -117,14 +117,14 @@ function FloatingTabs({ state, descriptors, navigation }: BottomTabBarProps) {
                   }}
                 >
                   <LinearGradient
-                    colors={['#247dca', '#6749c4']}
+                    colors={['#1767b3', '#299dc2']}
                     style={StyleSheet.absoluteFill}
                     pointerEvents="none"
                   />
                   <Icon size={24} color="#d8f2ff" strokeWidth={1.8} />
                 </View>
               ) : (
-                <Icon size={23} color="#7986a9" strokeWidth={1.6} />
+                <Icon size={23} color="#bed9ec" strokeWidth={1.6} />
               )}
             </Pressable>
           );

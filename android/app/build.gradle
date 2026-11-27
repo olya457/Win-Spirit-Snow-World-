@@ -77,9 +77,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.coin.strike.wins.pirit.snowworld"
+    namespace "com.coin.strike.snowspirit.adventure"
     defaultConfig {
-        applicationId "com.coin.strike.wins.pirit.snowworld"
+        applicationId "com.coin.strike.snowspirit.adventure"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

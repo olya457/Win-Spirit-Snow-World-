@@ -1,4 +1,4 @@
-package com.coin.strike.wins.pirit.snowworld
+package com.coin.strike.snowspirit.adventure
 
 import android.os.Bundle
 import com.facebook.react.ReactActivity

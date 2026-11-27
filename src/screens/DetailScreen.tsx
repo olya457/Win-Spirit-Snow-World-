@@ -143,7 +143,7 @@ export function DetailScreen({ route, navigation }: Props<'Detail'>) {
             }}
           >
             <LinearGradient
-              colors={['#080b1d11', 'transparent', colors.bg]}
+              colors={['#082c5811', 'transparent', colors.bg]}
               style={StyleSheet.absoluteFill}
             />
             <View style={[s.between, { padding: 18 }]}>
@@ -285,7 +285,7 @@ export function DetailScreen({ route, navigation }: Props<'Detail'>) {
                   </View>
                 </Pressable>
               ))}
-              <View style={[s.card, { backgroundColor: '#181129' }]}>
+              <View style={[s.card, { backgroundColor: '#103e65' }]}>
                 <Text style={s.heading}>Ingredients & allergens</Text>
                 <Text style={s.muted}>{item.ingredients}</Text>
                 <Text style={s.muted}>
@@ -342,7 +342,7 @@ export function DetailScreen({ route, navigation }: Props<'Detail'>) {
                 </>
               )}
               {item.tip && (
-                <View style={[s.card, { backgroundColor: '#181129' }]}>
+                <View style={[s.card, { backgroundColor: '#103e65' }]}>
                   <Text style={s.heading}>
                     {kind === 'games' ? 'Safety first' : 'Visitor tip'}
                   </Text>

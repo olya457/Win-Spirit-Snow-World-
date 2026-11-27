@@ -3,7 +3,7 @@ import { Pressable, Text, View } from 'react-native';
 import { ChevronLeft, ChevronRight } from 'lucide-react-native';
 import { IconButton } from './ui';
 import { colors, styles as s } from '../theme';
-import { availableSlots, localDate } from '../utils/booking';
+import { availableSlots, bookingWindow, localDate } from '../utils/booking';
 export function Calendar({
   value,
   onChange,
@@ -14,10 +14,7 @@ export function Calendar({
   const [month, setMonth] = useState(
     () => new Date(new Date().getFullYear(), new Date().getMonth(), 1),
   );
-  const today = localDate(new Date());
-  const limit = new Date();
-  limit.setDate(limit.getDate() + 90);
-  const end = localDate(limit);
+  const { start: today, end } = bookingWindow();
   const start = (month.getDay() + 6) % 7;
   const days = new Date(month.getFullYear(), month.getMonth() + 1, 0).getDate();
   const move = (direction: number) => {

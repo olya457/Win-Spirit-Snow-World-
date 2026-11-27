@@ -18,10 +18,34 @@ export const slots = [
   '18:30',
   '20:00',
 ];
-export const availableSlots = (date: string, now = Date.now()) =>
-  slots.filter(
+export function bookingWindow(now = Date.now()) {
+  const today = new Date(now);
+  const lastDay = new Date(
+    today.getFullYear(),
+    today.getMonth() + 5,
+    0,
+  ).getDate();
+  const end = new Date(
+    today.getFullYear(),
+    today.getMonth() + 4,
+    Math.min(today.getDate(), lastDay),
+  );
+  return { start: localDate(today), end: localDate(end) };
+}
+export function availableSlots(date: string, now = Date.now()) {
+  const window = bookingWindow(now);
+  if (
+    !/^\d{4}-\d{2}-\d{2}$/.test(date) ||
+    localDate(new Date(`${date}T12:00:00`)) !== date ||
+    date < window.start ||
+    date > window.end
+  ) {
+    return [];
+  }
+  return slots.filter(
     time => new Date(`${date}T${time}:00`).getTime() > now + 10 * 60 * 1000,
   );
+}
 export const optionPrice = (option: string) =>
   option.startsWith('Extra') ? (option.includes('Sauce') ? 1 : 2) : 0;
 export const cartPrice = (price: number, options: string[], quantity: number) =>

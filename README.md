@@ -30,7 +30,7 @@ Run `npm run ios` or `npm run android` in another terminal. Android requires JDK
 - Snow particles, staggered card entrances, animated counters, booking progress, timer glow and spring button feedback. Animations respect Reduce Motion and pause when screens are hidden.
 - Descriptive local asset filenames, with unused and duplicate images removed.
 
-Tickets, food orders, favorites, players and scores start empty. Catalog entries are park content supplied for the app. Booking dates use the device's local calendar; past slots cannot be selected.
+Tickets, food orders, favorites, players and scores start empty. Catalog entries are park content supplied for the app. Booking dates use the device's local calendar and extend four calendar months ahead, with the same daily time slots. Past slots cannot be selected.
 
 Bookings and food orders are stored on the device. There is no park server, payment gateway, inventory feed or kitchen integration. QR codes encode local booking/order details and are not server-issued admission credentials. The park map is illustrative, not GPS navigation. Connecting an operational park requires its API and authoritative availability data.
 

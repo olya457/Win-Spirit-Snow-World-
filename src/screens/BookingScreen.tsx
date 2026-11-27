@@ -31,7 +31,10 @@ export function BookingScreen({ route, navigation }: Props<'Booking'>) {
     ) {
       setStep(2);
       setTime('');
-      Alert.alert('Choose another time', 'This time has already passed.');
+      Alert.alert(
+        'Choose another time',
+        'Select an available time within the next four months.',
+      );
       return;
     }
     setBusy(true);
@@ -102,7 +105,7 @@ export function BookingScreen({ route, navigation }: Props<'Booking'>) {
       <Text style={s.muted}>
         {
           [
-            'Select a day within the next 90 days.',
+            'Book up to four months ahead. The schedule repeats daily.',
             'All times are local. Arrive 10 minutes early.',
             'Choose the number of guests. No names needed.',
             'Check your details before saving your ticket.',

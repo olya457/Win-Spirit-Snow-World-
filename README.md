@@ -1,97 +1,54 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Win Spirit Snow World
 
-# Getting Started
+React Native + TypeScript app based on the supplied winter park screens. All artwork comes from `src/assets`; the app does not download images.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## Run
 
-## Step 1: Start Metro
-
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
-
-To start the Metro dev server, run the following command from the root of your React Native project:
+Use Node 22.11 or newer.
 
 ```sh
-# Using npm
-npm start
-
-# OR using Yarn
-yarn start
-```
-
-## Step 2: Build and run your app
-
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
-
-```sh
-# Using npm
-npm run android
-
-# OR using Yarn
-yarn android
-```
-
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
+npm install
+cd ios
 bundle exec pod install
+cd ..
+npm start
 ```
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+Run `npm run ios` or `npm run android` in another terminal. Android requires JDK 17 and an installed Android SDK. iOS requires Xcode and the Ruby dependencies from the Gemfile.
+
+## Features
+
+- Four-second WebView snow animation, followed by first-run onboarding.
+- Five floating navigation tabs with icon-only buttons.
+- Searchable catalogs with the supplied descriptions, safety instructions, categories and local images.
+- Date, time and guest selection; saved QR tickets; used and cancelled ticket history.
+- Food customization, quantity controls, cart totals and saved QR orders.
+- Illustrated park map with selectable locations, filters, zoom and detail links.
+- Game favorites, persistent timers and user-created player/team scoreboards.
+- AsyncStorage persistence with serialized writes and visible storage errors.
+- Responsive layouts for compact phones, landscape, and the outer/inner Duo display sizes; catalog columns and detail panels adjust without resetting screen state.
+- Snow particles, staggered card entrances, animated counters, booking progress, timer glow and spring button feedback. Animations respect Reduce Motion and pause when screens are hidden.
+- Descriptive local asset filenames, with unused and duplicate images removed.
+
+Tickets, food orders, favorites, players and scores start empty. Catalog entries are park content supplied for the app. Booking dates use the device's local calendar; past slots cannot be selected.
+
+Bookings and food orders are stored on the device. There is no park server, payment gateway, inventory feed or kitchen integration. QR codes encode local booking/order details and are not server-issued admission credentials. The park map is illustrative, not GPS navigation. Connecting an operational park requires its API and authoritative availability data.
+
+## Structure
+
+- `src/components`: shared controls, responsive screen shell, calendar and motion.
+- `src/hooks`: live window and safe-area layout measurements.
+- `src/data`: catalog content and local image mapping.
+- `src/navigation`: typed stack and floating tabs.
+- `src/screens`: onboarding, catalogs, details, booking, food, map and game tools.
+- `src/store`: persisted application state.
+- `src/theme`: shared colors and typography.
+- `src/utils`: pricing, time slots and references.
+
+## Checks
 
 ```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
+npm run typecheck
+npm test -- --runInBand
+npm run lint
 ```
-
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
-
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
-
-## Step 3: Modify your app
-
-Now that you have successfully run the app, let's make changes!
-
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.

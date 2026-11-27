@@ -1,0 +1,623 @@
+{
+  "games": [
+    {
+      "id": "games-1",
+      "name": "Snow Fortress Challenge",
+      "category": "Snow Building",
+      "short": "Build a snow fortress with strong walls, towers, and creative decorations.",
+      "description": "Snow Fortress Challenge is a creative winter building game where participants work individually or in teams to construct a snow fortress. Players use snow blocks to create walls, towers, entrances, and decorative elements.\nThe objective is to build a stable and visually impressive fortress within the available time. Players can experiment with different shapes, construction techniques, and creative designs.",
+      "duration": "45 min",
+      "difficulty": "Intermediate",
+      "capacity": "2–6 Players",
+      "steps": [
+        "Choose a designated snow-building area.",
+        "Divide participants into teams if necessary.",
+        "Plan the fortress design and construction layout.",
+        "Create snow blocks and build the fortress walls.",
+        "Add towers, entrances, and decorative elements.",
+        "Complete construction before the timer ends.",
+        "Compare the completed fortresses."
+      ],
+      "equipment": "Snow, snow shovels, snow molds, waterproof gloves.",
+      "tip": "Build only low, stable structures. Do not create roofs, tunnels, or enclosed spaces that could collapse. Use lightweight equipment and avoid hard ice blocks.",
+      "scoring": "Structural Stability: 10 points.\nCreative Design: 10 points.\nFortress Size: 10 points.\nDecorative Details: 10 points.\nMaximum Score: 40 points."
+    },
+    {
+      "id": "games-2",
+      "name": "Snow Bowling",
+      "category": "Snow Challenges",
+      "short": "Knock down bowling pins with snowballs and compete for the highest score.",
+      "description": "Snow Bowling is a winter version of traditional bowling where players use soft snowballs instead of bowling balls. Six lightweight pins are arranged on a flat snowy surface.\nEach player attempts to knock down as many pins as possible with a limited number of throws. The game is suitable for individuals, families, and small groups.",
+      "duration": "15 min",
+      "difficulty": "Easy",
+      "capacity": "1–4 Players",
+      "steps": [
+        "Arrange six bowling pins in a triangular formation.",
+        "Mark a throwing line at a safe distance.",
+        "Give each player three snowballs per round.",
+        "Throw snowballs toward the pins.",
+        "Count the number of knocked-down pins.",
+        "Reset the pins after each player's turn.",
+        "Complete three rounds and calculate the final scores."
+      ],
+      "equipment": "Six lightweight bowling pins, soft snowballs, marked throwing line.",
+      "tip": "Use soft snowballs without ice or stones. Throw only toward the designated target area.",
+      "scoring": "Each knocked-down pin awards 1 point.\nMaximum Score: 54 points over three rounds."
+    },
+    {
+      "id": "games-3",
+      "name": "Snowman Creator",
+      "category": "Family Games",
+      "short": "Build and decorate your own snowman using creative winter accessories.",
+      "description": "Snowman Creator is a creative winter game where participants build original snowmen using snow and decorative accessories.\nPlayers can experiment with different sizes, shapes, facial expressions, and clothing elements. The goal is to create a unique snow character before the timer ends.",
+      "duration": "30 min",
+      "difficulty": "Easy",
+      "capacity": "1–5 Players",
+      "steps": [
+        "Choose a suitable snow-building location.",
+        "Gather snow and create three snowballs of different sizes.",
+        "Stack the snowballs to form the snowman's body.",
+        "Add facial features and decorative accessories.",
+        "Create a unique character design.",
+        "Finish the snowman before the timer ends.",
+        "Compare the finished creations."
+      ],
+      "equipment": "Snow, waterproof gloves, scarves, hats, lightweight decorations.",
+      "tip": "Avoid heavy decorations and sharp objects. Build snowmen at a manageable height.",
+      "scoring": "Creativity: 10 points.\nDecoration: 10 points.\nSnowman Stability: 10 points.\nOriginal Design: 10 points.\nMaximum Score: 40 points."
+    },
+    {
+      "id": "games-4",
+      "name": "Snowball Target",
+      "category": "Snow Challenges",
+      "short": "Test your accuracy by throwing snowballs at targets with different point values.",
+      "description": "Snowball Target is an accuracy-based winter game where participants throw soft snowballs toward designated targets.\nEach target has a different point value depending on its size and position. Players must aim carefully to achieve the highest possible score.",
+      "duration": "15 min",
+      "difficulty": "Easy",
+      "capacity": "1–4 Players",
+      "steps": [
+        "Place the target board in a designated safe area.",
+        "Mark the throwing line.",
+        "Give each player five snowballs.",
+        "Throw snowballs toward the targets.",
+        "Record the points earned for each successful hit.",
+        "Complete three rounds.",
+        "Compare the final scores."
+      ],
+      "equipment": "Soft snowballs, target board, marked throwing line.",
+      "tip": "Use only soft snowballs. Keep all participants behind the throwing line and never aim at people.",
+      "scoring": "Outer Target: 5 points.\nMiddle Target: 10 points.\nCenter Target: 15 points.\nMaximum Score: 225 points."
+    },
+    {
+      "id": "games-5",
+      "name": "Snow Treasure Hunt",
+      "category": "Family Games",
+      "short": "Follow winter clues and discover hidden treasures throughout a snowy play area.",
+      "description": "Snow Treasure Hunt is an exploration game where players search for hidden themed objects in a designated winter playground.\nParticipants receive clues that help them locate different treasure points. Each discovered object brings players closer to completing the challenge.",
+      "duration": "25 min",
+      "difficulty": "Easy",
+      "capacity": "2–6 Players",
+      "steps": [
+        "Divide players into teams or play individually.",
+        "Receive the first treasure clue.",
+        "Explore the designated game area.",
+        "Follow clues to discover hidden objects.",
+        "Collect the treasure tokens.",
+        "Return to the starting point before the timer ends.",
+        "Count the collected tokens."
+      ],
+      "equipment": "Treasure tokens, clue cards, collection bags.",
+      "tip": "Stay within the designated play area. Do not dig into deep snow or enter restricted locations.",
+      "scoring": "Each collected treasure token awards 5 points.\nMaximum Score: 50 points for 10 tokens."
+    },
+    {
+      "id": "games-6",
+      "name": "Arctic Obstacle Race",
+      "category": "Team Games",
+      "short": "Complete a winter obstacle course featuring snow hills, cones, and checkpoints.",
+      "description": "Arctic Obstacle Race is a winter competition where players complete a specially prepared obstacle course.\nThe route includes small snow hills, marked turns, cones, and checkpoints. Participants must complete the course while following the designated route.",
+      "duration": "20 min",
+      "difficulty": "Intermediate",
+      "capacity": "2–8 Players",
+      "steps": [
+        "Review the obstacle course layout.",
+        "Divide participants into teams if necessary.",
+        "Start the timer.",
+        "Navigate through the marked obstacles.",
+        "Complete every checkpoint in the correct order.",
+        "Cross the finish line.",
+        "Record the completion time."
+      ],
+      "equipment": "Cones, flags, stopwatch, marked course.",
+      "tip": "Avoid pushing, running on icy surfaces, and attempting unsafe jumps. Use only low, stable obstacles.",
+      "scoring": "The fastest valid completion time wins.\nMissing a checkpoint adds a 10-second penalty."
+    },
+    {
+      "id": "games-7",
+      "name": "Snow Sculpture Contest",
+      "category": "Snow Building",
+      "short": "Create unique snow sculptures inspired by animals, castles, and winter characters.",
+      "description": "Snow Sculpture Contest is a creative winter challenge where participants transform snow into artistic sculptures.\nPlayers can build snow animals, miniature castles, winter characters, or abstract designs. The objective is to create an original sculpture within the available time.",
+      "duration": "40 min",
+      "difficulty": "Intermediate",
+      "capacity": "1–6 Players",
+      "steps": [
+        "Choose a sculpture theme.",
+        "Prepare a suitable snow-building area.",
+        "Gather and shape snow into a basic structure.",
+        "Add details using approved sculpting tools.",
+        "Complete the sculpture before the timer ends.",
+        "Present the finished creation.",
+        "Evaluate the sculptures."
+      ],
+      "equipment": "Snow, plastic snow molds, lightweight sculpting tools, waterproof gloves.",
+      "tip": "Use lightweight plastic tools. Avoid unstable structures, sharp objects, and heavy ice blocks.",
+      "scoring": "Creativity: 10 points.\nDetail: 10 points.\nOriginality: 10 points.\nOverall Appearance: 10 points.\nMaximum Score: 40 points."
+    },
+    {
+      "id": "games-8",
+      "name": "Polar Relay Race",
+      "category": "Team Games",
+      "short": "Compete in a winter team relay by transporting objects between marked checkpoints.",
+      "description": "Polar Relay Race is a team-based winter game where participants complete a series of short relay challenges.\nPlayers must carry lightweight objects between checkpoints and pass them to the next teammate. The team that completes the entire relay course in the shortest time wins.",
+      "duration": "20 min",
+      "difficulty": "Easy",
+      "capacity": "4–10 Players",
+      "steps": [
+        "Divide players into two or more teams.",
+        "Mark the starting line and checkpoints.",
+        "Give each team a relay object.",
+        "Start the race.",
+        "Each player carries the object to the next checkpoint.",
+        "Pass the object to the next teammate.",
+        "Continue until every player has completed their section."
+      ],
+      "equipment": "Lightweight relay objects, cones, flags, stopwatch.",
+      "tip": "Maintain a safe distance between teams and avoid slippery surfaces.",
+      "scoring": "The first team to finish the course correctly wins.\nDropping the relay object requires the player to pick it up before continuing."
+    }
+  ],
+  "rides": [
+    {
+      "id": "rides-1",
+      "name": "Arctic Tubing Rush",
+      "category": "Snow Tubing",
+      "short": "Enjoy an exciting downhill snow tubing experience on a specially designed winter track.",
+      "description": "Arctic Tubing Rush offers a fun and accessible snow tubing experience for visitors who want to enjoy the excitement of sliding down a snowy hill. The attraction features a specially prepared track with smooth turns, gentle curves, and a comfortable landing area.\nParticipants ride individual inflatable snow tubes while enjoying beautiful winter surroundings and colorful track lighting. The attraction is suitable for beginners and visitors looking for an enjoyable winter activity.",
+      "duration": "15 min",
+      "difficulty": "Easy",
+      "capacity": "1 person per tube",
+      "price": 18,
+      "steps": [
+        "Remain seated inside the tube throughout the ride.",
+        "Hold the tube handles during descent.",
+        "Wait for the instructor's signal before starting.",
+        "Exit the landing area immediately after stopping."
+      ],
+      "location": "Arctic Tubing Zone"
+    },
+    {
+      "id": "rides-2",
+      "name": "Polar Family Slide",
+      "category": "Family Rides",
+      "short": "Share a winter tubing adventure with your family on a wide, gentle snow track.",
+      "description": "Polar Family Slide is a family-friendly attraction designed for visitors who want to enjoy snow tubing together. The wide track features smooth slopes, gentle turns, and a controlled stopping area.\nSpecial multi-person inflatable tubes allow families and small groups to experience the ride together, subject to the approved capacity of each tube. The attraction provides an enjoyable introduction to winter tubing in a comfortable environment.",
+      "duration": "20 min",
+      "difficulty": "Easy",
+      "capacity": "2–4 persons",
+      "price": 28,
+      "steps": [
+        "Follow the instructor's seating instructions.",
+        "Use only the designated family tubes.",
+        "Keep hands and feet inside the tube.",
+        "Do not leave the tube while moving."
+      ],
+      "location": "Polar Family Slide Area"
+    },
+    {
+      "id": "rides-3",
+      "name": "Frost Speed Track",
+      "category": "Extreme Rides",
+      "short": "Experience a faster snow tubing ride with steep sections and challenging curves.",
+      "description": "Frost Speed Track is designed for visitors seeking a more intense snow tubing experience. The attraction features a steeper downhill section, faster acceleration, and a series of specially designed curves.\nThe track includes controlled entry and exit zones, with instructors supervising each ride. This attraction is recommended for visitors who are comfortable with faster winter rides.",
+      "duration": "15 min",
+      "difficulty": "Advanced",
+      "capacity": "1 person",
+      "price": 22,
+      "steps": [
+        "Follow all instructor directions.",
+        "Keep both hands on the tube handles.",
+        "Do not attempt to stand or change position during the ride.",
+        "Respect all posted height, age, and weight restrictions."
+      ],
+      "location": "Frost Speed Track"
+    },
+    {
+      "id": "rides-4",
+      "name": "Snow Sled Adventure",
+      "category": "Sledding",
+      "short": "Enjoy a classic sledding experience along a scenic snow-covered forest trail.",
+      "description": "Snow Sled Adventure combines traditional winter sledding with beautiful natural scenery. Visitors travel along a prepared snowy route surrounded by pine trees, winter decorations, and scenic viewpoints.\nThe trail features gentle downhill sections and wide turns, making it suitable for visitors who prefer a relaxed winter riding experience.",
+      "duration": "25 min",
+      "difficulty": "Easy",
+      "capacity": "1–2 persons",
+      "price": 16,
+      "steps": [
+        "Use only approved sleds.",
+        "Maintain a safe distance from other participants.",
+        "Stay within the designated sledding route.",
+        "Follow instructions at the starting and finishing areas."
+      ],
+      "location": "Snow Sled Area"
+    },
+    {
+      "id": "rides-5",
+      "name": "Northern Snowmobile Tour",
+      "category": "Snowmobiles",
+      "short": "Explore snowy forest trails on a guided snowmobile adventure.",
+      "description": "Northern Snowmobile Tour offers a guided journey through specially prepared winter routes surrounded by snow-covered forests and open snowy landscapes.\nParticipants receive a safety briefing before departure and follow an experienced instructor along the designated trail. The tour includes scenic sections and controlled riding areas.\nDriving eligibility and passenger capacity depend on the applicable safety requirements and vehicle specifications.",
+      "duration": "30 min",
+      "difficulty": "Intermediate",
+      "capacity": "1–2 persons per vehicle",
+      "price": 45,
+      "steps": [
+        "Wear the required protective equipment.",
+        "Follow the instructor throughout the tour.",
+        "Maintain a safe distance between vehicles.",
+        "Do not leave the designated route.",
+        "Follow all age and driving restrictions."
+      ],
+      "location": "Snowmobile Station"
+    },
+    {
+      "id": "rides-6",
+      "name": "Little Snow Explorers",
+      "category": "Family Rides",
+      "short": "Discover gentle snow slides and beginner-friendly winter attractions for younger visitors.",
+      "description": "Little Snow Explorers is a dedicated winter attraction area designed for younger visitors and families. The zone features small snow hills, gentle tubing slopes, and easy-to-use winter play equipment.\nThe attraction provides a supervised environment where children can become familiar with snow activities while enjoying a colorful winter playground.",
+      "duration": "20 min",
+      "difficulty": "Beginner",
+      "capacity": "1–4 persons",
+      "price": 12,
+      "steps": [
+        "Children must follow the attraction's supervision requirements.",
+        "Use age-appropriate equipment.",
+        "Wait until the landing area is clear.",
+        "Follow all instructions provided by park staff."
+      ],
+      "location": "Kids Snow Zone"
+    },
+    {
+      "id": "rides-7",
+      "name": "Ice Snake Run",
+      "category": "Snow Tubing",
+      "short": "Follow a winding snow tubing track filled with smooth turns and illuminated ice decorations.",
+      "description": "Ice Snake Run is a winding snow tubing attraction featuring a series of curved sections and scenic winter decorations.\nThe track passes between snow-covered hills and illuminated ice arches, creating an engaging ride with changing directions and beautiful views of the surrounding park.\nThis attraction is recommended for visitors who have already experienced basic snow tubing.",
+      "duration": "20 min",
+      "difficulty": "Intermediate",
+      "capacity": "1 person",
+      "price": 20,
+      "steps": [
+        "Stay seated throughout the entire ride.",
+        "Keep hands on the designated handles.",
+        "Do not enter the track without permission.",
+        "Leave the landing zone promptly after stopping."
+      ],
+      "location": "Arctic Tubing Zone"
+    },
+    {
+      "id": "rides-8",
+      "name": "Midnight Snow Ride",
+      "category": "Snow Tubing",
+      "short": "Experience snow tubing after sunset on beautifully illuminated winter tracks.",
+      "description": "Midnight Snow Ride transforms traditional snow tubing into an illuminated evening adventure. The attraction features glowing blue, purple, and pink track lighting, decorative snowflakes, and colorful winter installations.\nVisitors can enjoy the snowy landscape after sunset while riding along specially prepared tubing tracks.\nThe attraction combines gentle downhill sections with a festive winter atmosphere.",
+      "duration": "25 min",
+      "difficulty": "Easy",
+      "capacity": "1–2 persons",
+      "price": 24,
+      "steps": [
+        "Follow the instructor's directions.",
+        "Remain seated during the ride.",
+        "Use only the designated illuminated tracks.",
+        "Do not enter restricted areas."
+      ],
+      "location": "Midnight Ride Zone"
+    }
+  ],
+  "food": [
+    {
+      "id": "food-1",
+      "name": "Arctic Beef Burger",
+      "category": "Burgers",
+      "short": "Juicy beef burger with cheddar cheese, fresh vegetables, and signature sauce.",
+      "description": "Arctic Beef Burger features a grilled beef patty served in a toasted brioche bun with melted cheddar cheese, fresh lettuce, ripe tomatoes, pickles, and signature burger sauce. A filling meal for visitors taking a break between winter attractions.",
+      "size": "450 g",
+      "price": 14,
+      "ingredients": "Beef patty, brioche bun, cheddar cheese, lettuce, tomatoes, pickles, burger sauce.",
+      "options": ["Extra Cheese", "Extra Sauce", "No Pickles", "No Tomatoes"]
+    },
+    {
+      "id": "food-2",
+      "name": "Snow Chicken Burger",
+      "category": "Burgers",
+      "short": "Crispy chicken burger with fresh lettuce, cheese, and creamy sauce.",
+      "description": "Snow Chicken Burger combines crispy breaded chicken fillet, melted cheese, fresh lettuce, and creamy house sauce inside a soft toasted bun. The burger offers a crunchy texture and a mild, balanced flavor.",
+      "size": "400 g",
+      "price": 12,
+      "ingredients": "Chicken fillet, burger bun, cheese, lettuce, mayonnaise-based sauce.",
+      "options": ["Extra Cheese", "Extra Sauce", "No Lettuce"]
+    },
+    {
+      "id": "food-3",
+      "name": "Northern Chicken Plate",
+      "category": "Hot Meals",
+      "short": "Grilled chicken served with creamy mashed potatoes and roasted vegetables.",
+      "description": "Northern Chicken Plate features a tender grilled chicken breast accompanied by creamy mashed potatoes and a selection of roasted seasonal vegetables. A complete hot meal suitable for lunch or dinner after exploring the snow park.",
+      "size": "480 g",
+      "price": 16,
+      "ingredients": "Chicken breast, potatoes, butter, milk, carrots, broccoli, seasoning.",
+      "options": ["Extra Vegetables", "Extra Sauce", "No Butter"]
+    },
+    {
+      "id": "food-4",
+      "name": "Frosty Mushroom Pasta",
+      "category": "Hot Meals",
+      "short": "Creamy pasta with sautéed mushrooms, parmesan cheese, and fresh herbs.",
+      "description": "Frosty Mushroom Pasta combines freshly cooked pasta with sautéed mushrooms and a rich cream sauce. Finished with grated parmesan and fresh herbs, this dish provides a warm and satisfying meal during a winter park visit.",
+      "size": "420 g",
+      "price": 13,
+      "ingredients": "Pasta, mushrooms, cream, parmesan cheese, garlic, parsley.",
+      "options": ["Extra Parmesan", "Extra Mushrooms", "No Garlic"]
+    },
+    {
+      "id": "food-5",
+      "name": "Polar Mushroom Soup",
+      "category": "Soups",
+      "short": "Creamy mushroom soup served with crunchy golden croutons.",
+      "description": "Polar Mushroom Soup is prepared with fresh mushrooms, cream, and aromatic herbs. The soup has a smooth texture and rich mushroom flavor, served warm with crispy bread croutons.",
+      "size": "350 ml",
+      "price": 8,
+      "ingredients": "Mushrooms, cream, vegetable broth, onions, garlic, croutons.",
+      "options": ["Extra Croutons", "No Croutons"]
+    },
+    {
+      "id": "food-6",
+      "name": "Arctic Chicken Soup",
+      "category": "Soups",
+      "short": "Traditional chicken soup with vegetables, noodles, and fresh herbs.",
+      "description": "Arctic Chicken Soup is a comforting hot soup made with tender chicken pieces, noodles, carrots, and aromatic herbs. A light meal for visitors who want something warm between outdoor activities.",
+      "size": "400 ml",
+      "price": 9,
+      "ingredients": "Chicken, noodles, carrots, celery, onions, chicken broth, parsley.",
+      "options": ["Extra Noodles", "No Parsley"]
+    },
+    {
+      "id": "food-7",
+      "name": "Frosty Cheese Fries",
+      "category": "Snacks",
+      "short": "Crispy golden fries topped with warm melted cheese sauce.",
+      "description": "Frosty Cheese Fries feature freshly prepared golden potato fries served with a generous portion of warm cheese sauce. A simple snack to enjoy during a break from winter activities.",
+      "size": "250 g",
+      "price": 6,
+      "ingredients": "Potatoes, vegetable oil, cheese sauce, salt.",
+      "options": ["Extra Cheese Sauce", "No Sauce"]
+    },
+    {
+      "id": "food-8",
+      "name": "Snow Chicken Bites",
+      "category": "Snacks",
+      "short": "Crispy chicken bites served with your choice of dipping sauce.",
+      "description": "Snow Chicken Bites are bite-sized pieces of tender chicken coated in a crispy golden crust. Served hot with a choice of dipping sauce, they are convenient for sharing or enjoying as a quick snack.",
+      "size": "220 g",
+      "price": 9,
+      "ingredients": "Chicken breast, breadcrumbs, flour, eggs, seasoning.",
+      "options": ["BBQ Sauce", "Garlic Sauce", "Cheese Sauce"]
+    },
+    {
+      "id": "food-9",
+      "name": "North Pole Hot Chocolate",
+      "category": "Hot Drinks",
+      "short": "Rich hot chocolate topped with whipped cream and marshmallows.",
+      "description": "North Pole Hot Chocolate is a rich chocolate drink prepared with warm milk and cocoa. Topped with whipped cream, soft marshmallows, and chocolate flakes, it is a popular choice for cold winter days.",
+      "size": "300 ml",
+      "price": 5,
+      "ingredients": "Milk, cocoa, chocolate, whipped cream, marshmallows.",
+      "options": ["Extra Marshmallows", "Extra Whipped Cream", "No Toppings"]
+    },
+    {
+      "id": "food-10",
+      "name": "Winter Cinnamon Tea",
+      "category": "Hot Drinks",
+      "short": "Warm fruit tea infused with cinnamon, apple, and orange.",
+      "description": "Winter Cinnamon Tea is a fragrant hot drink combining apple, orange, cinnamon, and black tea. Served warm, it provides a refreshing fruit flavor with gentle winter spices.",
+      "size": "350 ml",
+      "price": 4,
+      "ingredients": "Black tea, apple, orange, cinnamon.",
+      "options": ["Extra Honey", "No Cinnamon", "No Sweetener"]
+    },
+    {
+      "id": "food-11",
+      "name": "Winter Apple Pie",
+      "category": "Desserts",
+      "short": "Warm apple pie with cinnamon served with vanilla ice cream.",
+      "description": "Winter Apple Pie features a golden pastry crust filled with tender apple slices and cinnamon. Served warm with a scoop of vanilla ice cream, it is a classic dessert for the winter season.",
+      "size": "180 g",
+      "price": 7,
+      "ingredients": "Apples, flour, butter, sugar, cinnamon, vanilla ice cream.",
+      "options": ["Extra Ice Cream", "No Ice Cream", "Extra Cinnamon"]
+    },
+    {
+      "id": "food-12",
+      "name": "Christmas Gingerbread Cookies",
+      "category": "Desserts",
+      "short": "Traditional gingerbread cookies decorated with festive icing.",
+      "description": "Christmas Gingerbread Cookies are freshly baked cookies flavored with ginger, cinnamon, and warm spices. Decorated with festive icing, they are ideal for enjoying with hot chocolate or tea.",
+      "size": "150 g",
+      "price": 6,
+      "ingredients": "Flour, butter, sugar, ginger, cinnamon, eggs, icing.",
+      "options": ["Extra Icing", "No Icing"]
+    }
+  ],
+  "activities": [
+    {
+      "id": "activities-1",
+      "name": "Snow Forest Walk",
+      "category": "Nature",
+      "short": "Enjoy a peaceful walk through a beautiful snow-covered forest filled with winter scenery.",
+      "description": "Snow Forest Walk offers a relaxing journey along a specially prepared winter trail surrounded by tall pine trees covered in fresh snow. The route features scenic viewpoints, decorative winter installations, and peaceful resting spots.\nVisitors can enjoy the natural beauty of the snowy forest, take photographs, and discover the quiet atmosphere of the winter landscape.",
+      "duration": "30–45 min",
+      "difficulty": "Easy",
+      "capacity": "All Ages",
+      "steps": [
+        "Enter the marked forest walking trail.",
+        "Follow the designated route through snow-covered pine trees.",
+        "Explore scenic viewpoints and winter decorations.",
+        "Take photographs at designated locations.",
+        "Complete the route at the forest exit."
+      ],
+      "equipment": "Warm winter clothing, waterproof boots, gloves.",
+      "tip": "Wear comfortable winter footwear and remain on marked walking paths.",
+      "location": "Snow Forest Trail"
+    },
+    {
+      "id": "activities-2",
+      "name": "Arctic Snow Maze",
+      "category": "Exploration",
+      "short": "Find your way through a large snow maze filled with winding paths and hidden turns.",
+      "description": "Arctic Snow Maze is an outdoor winter labyrinth built from high snow walls and interconnected passages. Visitors must navigate through different routes, discover hidden turns, and find the correct path toward the exit.\nThe maze includes several dead ends, decorative winter elements, and multiple route options, making each exploration an engaging experience.",
+      "duration": "20 min",
+      "difficulty": "Intermediate",
+      "capacity": "Ages 6+",
+      "steps": [
+        "Enter the maze through the main entrance.",
+        "Explore the snow corridors and choose your route.",
+        "Look for directional clues along the paths.",
+        "Navigate around dead ends and obstacles.",
+        "Reach the designated maze exit."
+      ],
+      "equipment": "Warm clothing, waterproof boots.",
+      "tip": "Stay within the marked maze boundaries. Younger children should be accompanied by an adult.",
+      "location": "Arctic Maze Zone"
+    },
+    {
+      "id": "activities-3",
+      "name": "Ice Sculpture Walk",
+      "category": "Creative",
+      "short": "Explore a beautiful exhibition of illuminated ice sculptures and artistic winter installations.",
+      "description": "Ice Sculpture Walk invites visitors to explore an outdoor gallery featuring detailed ice sculptures created in different shapes and styles.\nThe exhibition includes ice animals, winter characters, decorative castles, and abstract artistic compositions. Colorful blue, purple, and pink lighting highlights the transparent ice structures and creates a visually impressive winter environment.",
+      "duration": "25 min",
+      "difficulty": "Easy",
+      "capacity": "All Ages",
+      "steps": [
+        "Enter the ice sculpture exhibition area.",
+        "Follow the marked gallery route.",
+        "Discover sculptures inspired by winter nature and fantasy.",
+        "Explore illuminated installations and decorative ice structures.",
+        "Take photographs from designated viewing areas."
+      ],
+      "equipment": "Warm clothing, winter footwear.",
+      "tip": "Do not touch or climb the ice sculptures. Keep a safe distance from the installations.",
+      "location": "Ice Sculpture Gallery"
+    },
+    {
+      "id": "activities-4",
+      "name": "Snowman Village",
+      "category": "Family",
+      "short": "Visit a charming winter village filled with creative snowmen and festive decorations.",
+      "description": "Snowman Village is a family-friendly winter area featuring snowmen of different sizes, creative snow figures, and colorful festive decorations.\nVisitors can explore the village, discover unique snow characters, take photographs, and create their own snowman in a designated snow-building area.\nThe village features decorated pine trees, winter pathways, and illuminated installations that create a cheerful holiday atmosphere.",
+      "duration": "30 min",
+      "difficulty": "Easy",
+      "capacity": "All Ages",
+      "steps": [
+        "Explore the snowman village.",
+        "Discover different snowman designs and decorations.",
+        "Visit the designated snow-building area.",
+        "Create your own snowman using available snow.",
+        "Take photographs with your finished creation."
+      ],
+      "equipment": "Waterproof gloves, warm winter clothing, snow-building accessories.",
+      "tip": "Use soft snow for building and avoid damaging existing snow sculptures.",
+      "location": "Snowman Village Zone"
+    },
+    {
+      "id": "activities-5",
+      "name": "Northern Lights Trail",
+      "category": "Nature",
+      "short": "Walk through a glowing winter forest decorated with colorful lights and illuminated snow installations.",
+      "description": "Northern Lights Trail is an illuminated evening walking route through a beautiful snow-covered forest.\nThe trail features glowing arches, decorative snowflakes, illuminated trees, and colorful light installations inspired by the northern lights.\nBlue, purple, and pink lighting reflects across the snow, creating a visually impressive atmosphere throughout the route.",
+      "duration": "40 min",
+      "difficulty": "Easy",
+      "capacity": "All Ages",
+      "steps": [
+        "Enter the illuminated forest trail.",
+        "Walk through decorative glowing arches.",
+        "Discover themed light installations along the route.",
+        "Visit illuminated winter photography spots.",
+        "Finish the trail at the northern lights viewing area."
+      ],
+      "equipment": "Warm winter clothing, waterproof boots.",
+      "tip": "Follow the illuminated walking route and avoid entering unlit forest areas.",
+      "location": "Northern Lights Forest"
+    },
+    {
+      "id": "activities-6",
+      "name": "Polar Viewpoint",
+      "category": "Relaxation",
+      "short": "Enjoy panoramic views of the winter entertainment park from a scenic observation platform.",
+      "description": "Polar Viewpoint is a dedicated observation platform overlooking the main areas of Win Spirit Snow World.\nVisitors can enjoy panoramic views of snow tubing tracks, winter attractions, snow-covered forests, and illuminated entertainment zones.\nThe viewpoint includes comfortable viewing areas, protective railings, and designated photography spots.\nDuring the evening, visitors can observe the colorful lighting installations throughout the winter park.",
+      "duration": "15 min",
+      "difficulty": "Easy",
+      "capacity": "All Ages",
+      "steps": [
+        "Follow the marked path toward the observation platform.",
+        "Enter the designated viewing area.",
+        "Explore panoramic views of the park.",
+        "Take photographs of the surrounding winter landscape.",
+        "Return along the marked walking route."
+      ],
+      "equipment": "Warm clothing, comfortable winter footwear.",
+      "tip": "Stay behind protective railings and avoid leaning over the platform edges.",
+      "location": "Polar Viewpoint Platform"
+    },
+    {
+      "id": "activities-7",
+      "name": "Snowshoe Discovery Trail",
+      "category": "Exploration",
+      "short": "Explore snowy landscapes on a dedicated winter trail using traditional snowshoes.",
+      "description": "Snowshoe Discovery Trail offers visitors an opportunity to explore snow-covered landscapes using specially designed snowshoes.\nThe trail passes through forest sections, open snowy areas, and scenic viewpoints. Information boards along the route introduce visitors to winter nature, local wildlife, and snow-covered environments.\nThis activity is suitable for visitors who enjoy walking and exploring natural winter landscapes.",
+      "duration": "45 min",
+      "difficulty": "Intermediate",
+      "capacity": "Ages 10+",
+      "steps": [
+        "Visit the equipment station and collect suitable snowshoes.",
+        "Follow the marked trail entrance.",
+        "Walk through snowy forest sections.",
+        "Discover winter nature information points.",
+        "Complete the trail and return the equipment."
+      ],
+      "equipment": "Snowshoes, waterproof boots, warm clothing, gloves.",
+      "tip": "Choose properly fitted snowshoes, walk at a comfortable pace, and remain on designated trails.",
+      "location": "Snowshoe Trail Area"
+    },
+    {
+      "id": "activities-8",
+      "name": "Frozen Photo Adventure",
+      "category": "Family",
+      "short": "Discover themed winter photo locations featuring glowing snowflakes, ice arches, and festive decorations.",
+      "description": "Frozen Photo Adventure is a themed walking route connecting some of the most visually impressive photography locations in the winter entertainment park.\nVisitors can explore giant illuminated snowflakes, decorative ice arches, colorful winter installations, festive Christmas trees, and glowing snow sculptures.\nEach photo zone features a unique visual theme and designated areas for taking photographs.",
+      "duration": "30 min",
+      "difficulty": "Easy",
+      "capacity": "All Ages",
+      "steps": [
+        "Begin the route at the main winter photo entrance.",
+        "Visit the giant snowflake installation.",
+        "Explore the illuminated ice arch area.",
+        "Discover Christmas-themed photography locations.",
+        "Finish the route at the main winter light installation."
+      ],
+      "equipment": "Warm winter clothing, smartphone or camera.",
+      "tip": "Use designated photo areas and avoid touching fragile decorative installations.",
+      "location": "Winter Photo Zone"
+    }
+  ]
+}

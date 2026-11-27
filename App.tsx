@@ -1,45 +1,69 @@
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
-
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
+import React, { useCallback, useState } from 'react';
 import {
-  SafeAreaProvider,
-  useSafeAreaInsets,
-} from 'react-native-safe-area-context';
-
-function App() {
-  const isDarkMode = useColorScheme() === 'dark';
-
-  return (
-    <SafeAreaProvider>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <AppContent />
-    </SafeAreaProvider>
-  );
-}
-
+  ActivityIndicator,
+  Pressable,
+  StatusBar,
+  Text,
+  View,
+} from 'react-native';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { AppProvider, useApp } from './src/store/AppStore';
+import { Splash, Onboarding } from './src/screens/Welcome';
+import { AppNavigator } from './src/navigation/AppNavigator';
+import { MotionProvider } from './src/components/Motion';
+import { colors, styles } from './src/theme';
 function AppContent() {
-  const safeAreaInsets = useSafeAreaInsets();
-
+  const { state, ready, error, retry } = useApp();
+  const [finished, setFinished] = useState(false);
+  const complete = useCallback(() => setFinished(true), []);
   return (
-    <View style={styles.container}>
-      <NewAppScreen
-        templateFileName="App.tsx"
-        safeAreaInsets={safeAreaInsets}
-      />
+    <View style={styles.screen}>
+      <StatusBar barStyle="light-content" backgroundColor={colors.bg} />
+      {!finished ? (
+        <Splash onComplete={complete} />
+      ) : !ready ? (
+        <View
+          style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}
+        >
+          <ActivityIndicator color={colors.blue} />
+        </View>
+      ) : state.onboarded ? (
+        <AppNavigator />
+      ) : (
+        <Onboarding />
+      )}
+      {error && (
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => {
+            if (ready) {
+              retry().catch(() => {});
+            }
+          }}
+          style={{
+            position: 'absolute',
+            top: 60,
+            left: 16,
+            right: 16,
+            padding: 14,
+            backgroundColor: '#602c53',
+            borderRadius: 12,
+          }}
+        >
+          <Text style={styles.text}>{error}</Text>
+        </Pressable>
+      )}
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-});
-
-export default App;
+export default function App() {
+  return (
+    <SafeAreaProvider>
+      <MotionProvider>
+        <AppProvider>
+          <AppContent />
+        </AppProvider>
+      </MotionProvider>
+    </SafeAreaProvider>
+  );
+}
